@@ -26,4 +26,4 @@ npm run dev
 npm run build
 ```
 
-El formulario prepara un correo dirigido a `informes@escuela.org.pe` mediante el cliente de correo del equipo.
+El formulario y el botón de preguntas preparan un mensaje dirigido a `informes@escuela.org.pe`. La persona puede abrirlo en Gmail o Outlook.com, o copiarlo para enviarlo desde su correo. El sitio no envía mensajes automáticamente.

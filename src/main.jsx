@@ -3,6 +3,8 @@ import { createRoot } from 'react-dom/client'
 import './index.css'
 import './brand.css'
 
+const registrationFormUrl = 'https://docs.google.com/forms/d/e/1FAIpQLSfDMdjGVrW65VzghSnzRFefDCZPofSNtv605rbI-18z9aThvA/viewform'
+
 const Arrow = ({ size = 18 }) => (
   <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
 )
@@ -104,7 +106,7 @@ function App() {
             <div className="hero-meta"><span>01</span><span className="hero-meta-line"></span><span>Laboratorio de aprendizaje</span></div>
             <h1>Haz que<br /><em>tu idea</em><br />se mueva<span className="hero-dot">.</span></h1>
             <p className="hero-subtitle">Una clase intensiva para quienes quieren pasar de la intención a una acción que transforma.</p>
-            <div className="hero-actions"><button className="lime-button" onClick={() => goTo('inscripcion')}>Reserva tu lugar <ArrowUp size={18} /></button></div>
+            <div className="hero-actions"><a className="lime-button" href={registrationFormUrl}>Reserva tu lugar <ArrowUp size={18} /></a></div>
             <div className="hero-foot"><span>Una clase de</span><strong>Escuela para el Desarrollo</strong><span className="hero-foot-rule"></span><span>Para agentes del cambio</span></div>
           </div>
           <div className="hero-image-wrap"><div className="hero-image"><img src="/territorios-hero-modern.png" alt="Personas colaborando alrededor de un mapa en un estudio contemporáneo" /><div className="image-wash"></div></div><div className="image-tag tag-top"><span>LAB / 01</span><strong>Ideas<br />en movimiento</strong></div><div className="image-tag tag-bottom"><span className="tag-cross">✳</span><span>Aprender<br />haciendo</span></div><div className="image-caption"><span></span> Sesión de aprendizaje colectivo</div></div>

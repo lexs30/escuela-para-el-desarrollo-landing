@@ -95,7 +95,7 @@ function App() {
       <header className="header">
         <a className="brand" href="#top" onClick={(e) => { e.preventDefault(); goTo('top') }} aria-label="Escuela para el Desarrollo, inicio"><img src="/logo-escuela-positivo.png" alt="Escuela para el Desarrollo" /></a>
         <nav className={menuOpen ? 'main-nav is-open' : 'main-nav'} aria-label="Navegación principal">
-          <button onClick={() => goTo('idea')}>La idea</button><button onClick={() => goTo('movimientos')}>El recorrido</button><button onClick={() => goTo('preguntas')}>Preguntas</button><button className="nav-cta" onClick={() => goTo('inscripcion')}>Quiero entrar <ArrowUp size={15} /></button>
+          <button onClick={() => goTo('idea')}>La idea</button><button onClick={() => goTo('movimientos')}>El recorrido</button><button onClick={() => goTo('preguntas')}>Preguntas</button>
         </nav>
         <button className="menu-button" onClick={() => setMenuOpen(!menuOpen)} aria-label={menuOpen ? 'Cerrar menú' : 'Abrir menú'} aria-expanded={menuOpen}><span></span><span></span></button>
       </header>

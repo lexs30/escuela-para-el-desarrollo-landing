@@ -22,8 +22,6 @@ body { min-width: 0; }
 .brand img { display: block; height: auto; max-height: 66px; object-fit: contain; width: 206px; }
 .main-nav button { color: var(--brand-charcoal); font-family: 'Poppins', Arial, sans-serif; }
 .main-nav button:hover { color: var(--brand-olive); }
-.main-nav .nav-cta { background: var(--brand-olive); color: var(--brand-white); }
-.main-nav .nav-cta:hover { background: var(--brand-gold); color: var(--brand-charcoal); }
 .menu-button span { background: var(--brand-charcoal); }
 
 .hero { background: var(--brand-olive); color: var(--brand-white); }
